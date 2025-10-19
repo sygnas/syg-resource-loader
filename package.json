@@ -1,0 +1,33 @@
+{
+  "name": "@sygnas/resource-loader",
+  "version": "1.0.0",
+  "description": "シンプルで軽量なリソースローディングライブラリ",
+  "moduleName": "sygResourceLoader",
+  "main": "./dist/ResourceLoader.js",
+  "module": "./dist/ResourceLoader.js",
+  "types": "./dist/ResourceLoader.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sygnas/syg-resource-loader.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "javascript",
+    "loader",
+    "preload"
+  ],
+  "author": "Hiroshi Fukuda <info.sygnas@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
